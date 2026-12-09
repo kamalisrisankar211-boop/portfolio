@@ -3,24 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>kamalisri | Video editor</title>
-<meta name="description" content="kamalisri - video editor. ">
+<title>kamalisri| Video Editor</title>
+<meta name="description" content="kamalisri - Video Editor. ">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="hero">
   <small>I AM</small>
-  <h1>kamalisri</h1>
-  <p class="role"> video editor</p>
+  <h1>Kamalisri</h1>
+  <p class="role">Video Editor</p>
   <div class="btns">
     <a class="btn solid" href="#work">My Work</a>
     <a class="btn" href="#contact">Contact Me</a>
   </div>
+  <a class="insta" href="https://instagram.com/creative.diary.us" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+    @creative.diary.us
+  </a>
 </header>
 
 <section id="work">
-  <div class="head"><h2>My Work</h2></div>
+  <div class="head">
+    <h2>My Work</h2>
+  </div>
   <div class="grid" id="grid"></div>
 </section>
 
@@ -31,22 +37,40 @@
       <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
       <div><span>Name</span><strong>kamalisri</strong></div>
     </div>
-    <!-- PHONE: inga un number maathunga (rendu idathula: href and text) -->
+    <a class="row" href="mailto:kamalisrisankar211@gmail.com">
+      <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></svg>
+      <div><span>Email</span><strong>kamalisrisankar211@gmail.com</strong></div>
+    </a>
+    <a class="row" href="https://instagram.com/creative.diary.us" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      <div><span>Instagram</span><strong>creative.diary.us</strong></div>
+    </a>
     <a class="row" href="tel:+919791215887">
       <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
       <div><span>Phone</span><strong>+91 97912 15887</strong></div>
     </a>
-    <!-- Instagram pinnadi add panna, idhai uncomment pannunga:
-    <a class="row" href="https://instagram.com/YOUR_ID" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
-      <div><span>Instagram</span><strong>@YOUR_ID</strong></div>
-    </a>
-    -->
   </div>
 </section>
 
-<footer>© <span id="yr"></span> kamalisri</footer>
+<footer>
+  © <span id="yr"></span> kamalisri·
+  <button id="ownerBtn" class="link">Owner login</button>
+</footer>
+
+<dialog id="loginBox">
+  <form id="loginForm" method="dialog">
+    <h3>Owner login</h3>
+    <input id="email" type="email" placeholder="Email" required autocomplete="username">
+    <input id="password" type="password" placeholder="Password" required autocomplete="current-password">
+    <p id="loginErr" class="err"></p>
+    <div class="btns">
+      <button type="submit" class="btn solid">Login</button>
+      <button type="button" class="btn" id="cancelLogin">Cancel</button>
+    </div>
+  </form>
+</dialog>
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
-  <script src="app.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
