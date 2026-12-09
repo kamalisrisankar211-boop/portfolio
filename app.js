@@ -4,7 +4,14 @@ const SUPABASE_KEY = "sb_publishable_ndZMrYgPH8g3ZR3lvmsaBQ_QgPWRnhr";
 const BUCKET = "videos";
 const MAX_MB = 50;
 
-const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+let sb;
+try {
+  sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+} catch (e) {
+  document.getElementById("grid").innerHTML =
+    '<p style="color:#ff8080;padding:20px">Error: ' + e.message + '</p>';
+  throw e;
+}
 const grid = document.getElementById("grid");
 const film = '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 8h3M4 12h3M4 16h3M17 8h3M17 12h3M17 16h3"/></svg>';
 const soonHTML = '<div class="soon">' + film + 'COMING SOON</div>';
